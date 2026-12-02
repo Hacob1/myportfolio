@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: #0d1424;
+    padding: 20px 10%;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo span,
+h1 span,
+section h2 span {
+    color: #168cff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #168cff;
+}
+
+/* Home */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(135deg, #080d18, #14294a);
+}
+
+.hero h3 {
+    color: #168cff;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #b8c2d3;
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #168cff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #0066cc;
+}
+
+/* Sections */
+section:not(.hero) {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#about p,
+#contact p {
+    color: #b8c2d3;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Skills */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.card {
+    background: #111c30;
+    padding: 30px;
+    border: 1px solid #243550;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #168cff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b8c2d3;
+}
+
+/* Footer */
+footer {
+    background: #0d1424;
+    padding: 20px;
+    text-align: center;
+    color: #8793a7;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
